@@ -1,5 +1,8 @@
 # vintagestory-god-bot
 
+> **Paused.** I'm not developing or supporting this project right now. The repository is
+> archived and read-only: no new issues, pull requests or discussions. I may pick it up again later.
+
 **A moody deity for your Vintage Story server: it watches the chat, remembers
 every player, builds a relationship with each of them — and, when it feels like
 it, answers, rewards or punishes. Powered by a local language model.**
@@ -10,8 +13,7 @@ Built with AI assistance.
 > release current at the time (`devidian/vintagestory:latest` with the
 > VintageRCon mod); the exact game version was not recorded, and the bot has not
 > been run against a newer server since. The code is published as it is, with a
-> safety layer and tests added for the release. If it works for you on a current
-> version — or you fix it — an issue or PR is very welcome.
+> safety layer and tests added for the release.
 >
 > **Not verified.** The published code (safety layer, RCON client) has only run
 > against *simulated* RCON and model servers, in two functional checks. Nobody has
